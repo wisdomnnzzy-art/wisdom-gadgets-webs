@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#100d0e">
+  <title>Products | WISDOM GADGETS</title>
+  <link rel="stylesheet" href="products.css">
+  <script src="products.js" defer></script>
+</head>
+
+<body>
+
+  <header class="navbar">
+    <a href="index.html" class="brand">
+      <span class="brand-icon">W</span>
+      <span>WISDOM <b>GADGETS</b></span>
+    </a>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="Products.html" class="active">Products</a>
+      <a href="about.html">About Us</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a class="nav-order" href="https://wa.me/2349015882038" target="_blank">
+      Let's Talk <span>↗</span>
+    </a>
+  </header>
+
+  <main>
+    <!-- HERO SECTION: Add your background image in Products.css -->
+    <section class="hero">
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+        <span class="eyebrow">WELCOME TO WISDOM GADGETS</span>
+
+        <h1>Technology.<br><span>Without Limits.</span></h1>
+
+        <p>
+          Discover premium smartphones, laptops, tablets, gaming devices
+          and accessories. Quality devices, honest deals and trusted service.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#shop" class="magic-btn">
+            Explore Products <span>✦</span>
+          </a>
+          <a href="https://wa.me/2349015882038" target="_blank" class="outline-btn">
+            Chat With Us ↗
+          </a>
+        </div>
+
+        <div class="hero-note">
+          <span class="live-dot"></span>
+          YOUR TRUSTED PLUG FOR PREMIUM DEVICES
+        </div>
+      </div>
+
+      <div class="hero-decoration">WG.</div>
+    </section>
+
+    <!-- BRAND INTRODUCTION -->
+    <section class="intro-section" id="about">
+      <div>
+        <span class="eyebrow">THE WISDOM EXPERIENCE</span>
+        <h2>More than gadgets.<br><span>It's a smarter choice.</span></h2>
+      </div>
+
+      <p>
+        At WISDOM GADGETS, we make premium technology accessible.
+        From the latest smartphones to powerful laptops and gaming devices,
+        we help you find the right device at the right price.
+      </p>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section class="shop-section" id="shop">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">OUR COLLECTION</span>
+          <h2>Explore Our <span>Products.</span></h2>
+          <p>Find your next favourite device.</p>
+        </div>
+
+        <span class="product-count" id="productCount">10 Products</span>
+      </div>
+
+      <div class="shop-controls">
+        <div class="search-box">
+          <span>⌕</span>
+          <input type="search" id="searchInput"
+            placeholder="Search iPhone, Samsung, laptops...">
+        </div>
+
+        <select id="sortSelect" aria-label="Sort products">
+          <option value="default">Sort: Featured</option>
+          <option value="low">Price: Low to High</option>
+          <option value="high">Price: High to Low</option>
+          <option value="az">Name: A to Z</option>
+        </select>
+      </div>
+
+      <div class="category-list" id="categoryFilters">
+        <button class="category-btn active" data-category="products.js">All Products</button>
+      </div>
+
+      <div class="products-grid" id="productsGrid">
+        <!-- Products are displayed here by Products.js -->
+      </div>
+
+      <div class="empty-state" id="emptyState" hidden>
+        <span>⌕</span>
+        <h3>No products found</h3>
+        <p>Try another search or select a different category.</p>
+      </div>
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <section class="benefits-section">
+      <span class="eyebrow">WHY WISDOM GADGETS?</span>
+      <h2>Shop with <span>confidence.</span></h2>
+
+      <div class="benefit-grid">
+        <article class="benefit-card">
+          <span>✦</span>
+          <h3>Premium Devices</h3>
+          <p>Carefully selected devices to meet your needs and expectations.</p>
+        </article>
+
+        <article class="benefit-card">
+          <span>◇</span>
+          <h3>Great Deals</h3>
+          <p>Competitive prices and exciting offers on available products.</p>
+        </article>
+
+        <article class="benefit-card">
+          <span>↗</span>
+          <h3>Nationwide Delivery</h3>
+          <p>We make it easy to get your device wherever you are in Nigeria.</p>
+        </article>
+
+        <article class="benefit-card">
+          <span>♡</span>
+          <h3>Trusted Service</h3>
+          <p>Friendly customer service from enquiry to delivery.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- CALL TO ACTION -->
+    <section class="contact-banner" id="contact">
+      <span class="eyebrow">READY TO UPGRADE?</span>
+      <h2>Your next device<br>is just a message away.</h2>
+      <p>Tell us what you're looking for. Let's get you connected.</p>
+
+      <a href="https://wa.me/2349015882038" target="_blank" class="magic-btn">
+        Contact WISDOM GADGETS ↗
+      </a>
+    </section>
+  </main>
+
+  <footer>
+    <a href="index.html" class="brand">
+      <span class="brand-icon">W</span>
+      <span>WISDOM <b>GADGETS</b></span>
+    </a>
+
+    <p>© 2026 WISDOM GADGETS. All rights reserved.</p>
+    <p>Asaba, Delta State, Nigeria · Nationwide Delivery Available</p>
+  </footer>
+
+</body>
+</html>
